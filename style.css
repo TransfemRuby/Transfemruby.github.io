@@ -1,0 +1,38 @@
+body {
+  background-color: #240f24;
+}
+h1, h2, h3 {
+	color: white;
+   font-family: "Raleway", sans-serif;
+   font-optical-sizing: auto;
+   font-weight: 200px;
+   font-style: normal;
+}
+p {
+   color: #ffe6ff;
+   font-family: "Raleway", sans-serif;
+   font-optical-sizing: auto;
+   font-weight: 75px;
+   font-style: normal;
+}
+.topnav a {
+	color: gray;
+    float: center;
+	font-family: "Raleway", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 75px;
+    font-style: normal;
+	font-size: 36px;
+
+}
+.topnav {
+  background-color: #333;
+  margin: auto;
+  overflow: hidden;
+  text-align: center; 
+  border-radius: 48px;
+  align-content: center;
+  justify-content: center;
+  transition: top 0.3s ease;
+  width: 30%;
+}
